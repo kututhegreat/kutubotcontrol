@@ -5,3 +5,5 @@ to connect the bots simply execute the lua script i gave you in the discord serv
 you can use the send command feature to send commands to the bots
 
 and much more
+
+https://discord.gg/YEfrP5UCq
